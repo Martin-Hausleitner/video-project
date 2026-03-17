@@ -1,0 +1,8 @@
+node_modules/
+out/
+.DS_Store
+
+# Large video files - too big for git
+public/*.mov
+public/*.MOV
+public/*.mp4
